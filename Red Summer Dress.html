@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopMate - Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body { 
+        font-family: 'Arial', sans-serif;
+        line-height: 1.6;
+        background-color: #f7f7f7;
+    }
+    body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #f7f7f7;
+    background-image:linear-gradient(180deg,rgba(0,0,0,00.3)0%,rgba(0,0,0,0.8)100%), 
+    url(bg12.jpg);
+    background-position:center;
+    background-size: cover;
+}
+
+
+    /* Header Section */
+    header {
+        background-color: #333;
+        color: white;
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    header .logo h1 {
+        font-size: 36px;
+        letter-spacing: 2px; 
+    }
+
+    header nav ul {
+        list-style-type: none;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    header nav ul li {
+        margin-left: 20px;
+    }
+
+    header nav ul li a {
+        text-decoration: none;
+        color: white;
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    header nav ul li a:hover {
+        color: #f8a500;
+    }
+
+    /* Hero Section */
+    .hero {
+        text-align: center;
+        padding: 60px 20px;
+        background-image: url('img/hero-bg.jpg');
+        background-size: cover;
+        background-position: center;
+        color: white;
+    }
+
+    .hero h2 {
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+
+    .hero p {
+        font-size: 20px;
+        margin-top: 10px;
+    }
+
+    /* Products Section */
+    #products {
+        padding: 40px 20px;
+        text-align: center;
+        background-color: white;
+    }
+
+    #products h2 {
+        font-size: 36px;
+        margin-bottom: 30px;
+    }
+
+    .product-container {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .product-card {
+        width: 280px;
+        padding: 20px;
+        background-color: #fff;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        border-radius: 8px;
+        transition: transform 0.3s;
+    }
+
+    .product-card img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+    }
+
+    .product-card h3 {
+        font-size: 24px;
+        margin-top: 15px;
+    }
+
+    .product-card p {
+        font-size: 18px;
+        color: #333;
+        margin-top: 10px;
+    }
+
+    .product-card button {
+        background-color: #f8a500;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        cursor: pointer;
+        margin-top: 10px;
+        border-radius: 5px;
+    }
+
+    .product-card button:hover {
+        background-color: #e58900;
+    }
+
+    .product-card:hover {
+        transform: translateY(-10px);
+    }
+
+    /* Footer Section */
+    footer {
+        background-color: #333;
+        color: white;
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    footer a {
+        color: #f8a500;
+        text-decoration: none;
+    }
+
+    footer a:hover {
+        text-decoration: underline;
+    }
+
+    /* Media Queries for responsiveness */
+    @media (max-width: 768px) {
+        .product-container {
+            justify-content: center;
+        }
+
+        .product-card {
+            width: 45%; /* Adjust width for smaller screens */
+        }
+    }
+
+    @media (max-width: 480px) {
+        .product-container {
+            flex-direction: column; /* Stack items vertically on very small screens */
+            align-items: center;
+        }
+
+        .product-card {
+            width: 100%; /* Make product cards full width */
+        }
+    }
+</style>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo">
+            <h1>Vaa-Edu-Poo</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Products Section -->
+    <section id="products">
+        <h2>Our Products</h2>
+        <div class="product-container">
+            <div class="product-card">
+                
+    
+                <img src="d1.jpg" alt="White Classic T-shirt">
+                <h3>Classic T-Shirt</h3>
+                <p>Rs:299/-</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="d2.jpg" alt="Cat design (s,m,l,xl,xxl)">
+                <h3>Cat design</h3>
+                <p>Rs:399/-</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="d3.jpg" alt="Blue Summer Dress">
+                <h3>Director (edition)</h3>
+                <p>Rs:499/-</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="d4.jpg" alt="Red Summer Dress">
+                <h3>11:11 Mine design</h3>
+                <p>Rs:499/-</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="d5.jpg" alt="Pink Summer Dress">
+                <h3>Paris style </h3>
+                <p>Rs:499/-</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="d6.jpg" alt="Green Summer Dress">
+                <h3>A (edition)</h3>
+                <p>Rs:599/-</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="d7.jpg" alt="Black Summer Dress">
+                <h3>Gray unique design</h3>
+                <p>Rs:899/-</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="d8.jpg" alt="Leather Jacket">
+                <h3>Under water design</h3>
+                <p>Rs:999/-</p>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 ShopMate. All rights reserved. | <a href="contact.html">Contact Us</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+<a href="product.html">
+    by using a dot com infoway we are able to create a local disk and a miraele o tjd  jin hjmuhfj jusivioijng
+    ny  tyhrb hsri vignehc eas veu <km>by indianworker in the sea of the ocena in an compoany </km>
+    
+</a>
